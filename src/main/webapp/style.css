@@ -1,0 +1,858 @@
+
+@charset "UTF-8";
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Yu Gothic", "Meiryo", sans-serif;
+    color: #263c32;
+    background-color: #f5f8f5;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    background-color: #075b43;
+    padding: 10px 0;
+}
+
+.navbar-logo {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.navbar-brand {
+    padding: 0;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #c5f0a5 !important;
+}
+
+
+/* =========================================
+   3. HOMEPAGE HERO
+========================================= */
+
+.hero {
+    background-color: #073d37;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(3, 35, 27, 0.78),
+            rgba(3, 35, 27, 0.30)
+        ),
+        url("./images/bg.jpg");
+
+    background-size: cover;
+    background-position: center 55%;
+    background-repeat: no-repeat;
+
+    color: white;
+    min-height: 600px;
+    padding: 100px 0;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.hero .container {
+    width: 100%;
+}
+
+.hero-subtitle {
+    color: #d5f4b3;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.hero-description {
+    color: white;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+/* Hide the large logo in the hero.
+   Keep the small navbar logo. */
+
+.hero-logo {
+    display: none !important;
+}
+
+/* Homepage button */
+
+.explore-btn {
+    display: inline-block;
+    background-color: white;
+    color: #08764c;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #d7f5bd;
+    color: #075b43;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   4. SECTION TITLES
+========================================= */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title p {
+    color: #269c61;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.section-title h2 {
+    color: #234c39;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.section-title span {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   5. HOMEPAGE CATEGORY SECTION
+========================================= */
+
+.category-section {
+    padding: 85px 0;
+    background-color: #f5f9f4;
+}
+
+.category-card {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+
+    background-color: white;
+    color: #245b40;
+
+    padding: 35px 15px;
+    border-radius: 18px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+
+    transition: 0.3s;
+    height: 100%;
+}
+
+.category-card:hover {
+    background-color: #e0f3df;
+    color: #08764c;
+    transform: translateY(-8px);
+}
+
+.category-card i {
+    font-size: 40px;
+    color: #249c61;
+}
+
+.category-card h5 {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.category-card span {
+    font-size: 12px;
+    color: #888;
+}
+
+
+/* =========================================
+   6. RECOMMENDED SECTION
+========================================= */
+
+.recommended-section {
+    padding: 85px 0;
+    background-color: white;
+}
+
+.all-spots-btn {
+    border: 1px solid #159b5c;
+    color: #159b5c;
+    padding: 12px 30px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.all-spots-btn:hover {
+    background-color: #159b5c;
+    color: white;
+}
+
+
+/* =========================================
+   7. TOURIST LIST HERO
+========================================= */
+
+.list-hero {
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 48, 37, 0.96),
+            rgba(8, 91, 61, 0.82),
+            rgba(8, 91, 61, 0.35)
+        );
+
+    color: white;
+}
+
+.list-hero-content {
+    max-width: 750px;
+}
+
+.list-hero-subtitle {
+    color: #b6e8c5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 22px;
+}
+
+.list-hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: bold;
+    line-height: 1.5;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.list-hero-description {
+    color: #e3f1e8;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.list-hero-btn {
+    display: inline-block;
+
+    background-color: white;
+    color: #08764c;
+
+    padding: 13px 32px;
+    border-radius: 30px;
+
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.list-hero-btn:hover {
+    background-color: #c9ecd3;
+    color: #075b43;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   8. OLD TOURIST LIST HEADER
+========================================= */
+
+.list-header {
+    background-color: #eaf5ec;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.list-header p {
+    color: #159b5c;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.list-header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.list-header span {
+    color: #777;
+}
+
+
+/* =========================================
+   9. TOURIST LIST SECTION
+========================================= */
+
+.item-list-section {
+    padding: 70px 0;
+    background-color: #f5f8f5;
+    color: #263c32;
+    min-height: 100vh;
+}
+
+.item-list-section .container {
+    max-width: 1200px;
+}
+
+
+/* =========================================
+   10. TOURIST CARD GRID
+========================================= */
+
+.spot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 28px;
+
+    width: 100%;
+    align-items: stretch;
+}
+
+
+/* =========================================
+   11. TOURIST CARDS
+========================================= */
+
+.spot-card {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+
+    background-color: white;
+
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.spot-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 12px 28px rgba(0,0,0,0.13);
+}
+
+
+/* =========================================
+   12. TOURIST PHOTOS
+========================================= */
+
+.spot-image {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.spot-card:hover .spot-image {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   13. TOURIST CARD CONTENT
+========================================= */
+
+.spot-content {
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.spot-prefecture {
+    display: inline-block;
+    align-self: flex-start;
+
+    background-color: #e2f3e5;
+    color: #08764c;
+
+    padding: 6px 15px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.spot-content h4 {
+    color: #234c39;
+
+    font-size: 21px;
+    font-weight: bold;
+
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+
+.spot-content p {
+    color: #777;
+    margin: 8px 0;
+}
+
+.spot-english {
+    font-size: 14px;
+    color: #999;
+}
+
+.spot-type {
+    color: #54836a;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   14. TOURIST DETAIL BUTTON
+========================================= */
+
+.spot-btn {
+    display: inline-block;
+    align-self: flex-start;
+
+    margin-top: auto;
+
+    background-color: #08764c;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 11px 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.spot-btn:hover {
+    background-color: #064c37;
+    color: white;
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   15. FOOTER
+========================================= */
+
+footer {
+    background-color: #073d37;
+    color: white;
+    padding: 40px 0;
+}
+
+footer h4 {
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #b8d9c6;
+}
+
+footer hr {
+    border-color: #8da99a;
+}
+
+footer small {
+    color: #b8d9c6;
+}
+
+
+/* =========================================
+   16. TABLET RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 992px) {
+
+    .spot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+}
+
+
+/* =========================================
+   17. MOBILE RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .navbar-logo {
+        width: 65px;
+        height: 55px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 70px 0;
+
+        background-position: center center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .category-section,
+    .recommended-section {
+        padding: 60px 0;
+    }
+
+    .list-hero {
+        min-height: 380px;
+        padding: 55px 7%;
+    }
+
+    .list-hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .list-hero h1 {
+        font-size: 36px;
+    }
+
+    .list-hero-description {
+        font-size: 14px;
+    }
+
+    .spot-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .spot-image {
+        height: 220px;
+    }
+
+    .spot-content {
+        padding: 20px;
+    }
+
+    .list-header h1 {
+        font-size: 30px;
+    }
+
+    footer {
+        padding: 35px 0;
+    }
+}
+
+.search-container {
+    width: 60%;
+    margin: 30px auto;
+}
+
+.search-container form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.search-container button {
+    padding: 12px 25px;
+    background-color: #006241;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background-color: #004d33;
+}
+
+
+/* SEARCH BOX */
+
+.search-container {
+    width: 65%;
+    max-width: 650px;
+    margin: 30px auto 10px;
+}
+
+.search-container form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 22px;
+    border: 1px solid #d5e2d8;
+    border-radius: 30px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-container input:focus {
+    border-color: #08764c;
+    box-shadow: 0 0 0 3px rgba(8, 118, 76, 0.1);
+}
+
+.search-container button {
+    padding: 12px 25px;
+    background-color: #08764c;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #064c37;
+}
+
+.search-result-heading {
+    margin-bottom: 35px;
+}
+
+.search-result-heading h2 {
+    color: #234c39;
+    font-weight: bold;
+}
+
+.search-result-heading p {
+    color: #777;
+}
+
+@media screen and (max-width: 600px) {
+    .search-container {
+        width: 100%;
+    }
+
+    .search-container form {
+        gap: 6px;
+    }
+
+    .search-container input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .search-container button {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}
+
+
+/* RANKING HERO */
+
+.ranking-hero {
+    background: linear-gradient(
+        135deg,
+        #e5f1e8,
+        #f5f8f3
+    );
+    padding: 55px 20px 50px;
+    text-align: center;
+}
+
+.ranking-hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.ranking-subtitle {
+    color: #54836a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 14px;
+}
+
+.ranking-hero-content h1 {
+    color: #075b43;
+    font-size: 38px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.ranking-divider {
+    width: 55px;
+    height: 3px;
+    background: #83b995;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.ranking-description {
+    color: #64776b;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .ranking-hero {
+        padding: 40px 15px;
+    }
+
+    .ranking-hero-content h1 {
+        font-size: 27px;
+    }
+}
+/* Ranking image overlay */
+.ranking-image-wrapper {
+    position: relative;
+}
+
+.ranking-number {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 60px;
+    height: 60px;
+    background-color: #075b43;
+    color: white;
+    font-size: 32px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    z-index: 2;
+}
+
+/* RANKING HERO - ALIGNMENT FIX */
+
+.ranking-hero {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center !important;
+}
+
+.ranking-hero-content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto !important;
+    text-align: center !important;
+}
+
+.ranking-hero-content h1 {
+    text-align: center !important;
+}
+
+.ranking-subtitle,
+.ranking-description {
+    text-align: center !important;
+}
+

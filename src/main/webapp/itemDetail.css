@@ -1,0 +1,508 @@
+
+@charset "UTF-8";
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f7f4;
+    font-family: "Yu Gothic", "Meiryo", sans-serif;
+    color: #26352d;
+}
+
+
+/* NAVBAR */
+
+.detail-navbar {
+    background-color: #006241;
+    min-height: 90px;
+    padding: 12px 0;
+}
+
+.navbar-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.detail-navbar .nav-link {
+    color: white;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.detail-navbar .nav-link:hover,
+.detail-navbar .nav-link.active {
+    color: #b9e5c9;
+}
+
+
+/* HERO SECTION */
+
+.detail-hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(
+        110deg,
+        #103d30 0%,
+        #28745a 55%,
+        #a5c8b9 100%
+    );
+    color: white;
+}
+
+.detail-hero-content {
+    max-width: 750px;
+}
+
+.hero-subtitle {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #c4ead2;
+    margin-bottom: 25px;
+}
+
+.detail-hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.detail-hero h3 {
+    font-size: 22px;
+    font-weight: normal;
+    color: #e1eee6;
+}
+
+.hero-location {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 30px;
+    background-color: white;
+    color: #006241;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #dceee3;
+    transform: translateY(-3px);
+    color: #00452e;
+}
+
+
+/* MAIN SECTION */
+
+.destination-section {
+    padding: 65px 0 80px;
+}
+
+.destination-section .container {
+    max-width: 1150px;
+}
+
+
+/* SECTION HEADING */
+
+.detail-section-heading {
+    margin-bottom: 30px;
+}
+
+.detail-section-heading span {
+    color: #00845a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.detail-section-heading h2 {
+    color: #174b35;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.detail-section-heading p {
+    color: #78867d;
+    font-size: 15px;
+}
+
+
+/* DESTINATION CARD */
+
+.destination-detail-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.destination-photo {
+    min-height: 430px;
+}
+
+.destination-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    object-fit: cover;
+}
+
+.destination-description {
+    padding: 40px;
+}
+
+.category-label {
+    display: inline-block;
+    background-color: #e5f1e9;
+    color: #006241;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.destination-description h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #174b35;
+    margin-top: 22px;
+}
+
+.english-name {
+    color: #8a968e;
+    font-size: 16px;
+}
+
+.destination-rating {
+    color: #e4a526;
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.fg-warning {
+    color: #e4a526;
+}
+
+.basic-info {
+    margin-top: 25px;
+}
+
+.basic-info div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf1ed;
+}
+
+.basic-info i {
+    font-size: 22px;
+    color: #00845a;
+}
+
+.basic-info span {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* VISITOR INFORMATION */
+
+.visitor-heading {
+    margin-top: 75px;
+}
+
+.visitor-card {
+    background-color: white;
+    border-radius: 14px;
+    padding: 30px 20px;
+    height: 100%;
+    min-height: 185px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.visitor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+.visitor-card i {
+    color: #00845a;
+    font-size: 30px;
+}
+
+.visitor-card h5 {
+    color: #174b35;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.visitor-card p {
+    color: #78867d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    margin-top: 75px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    color: #59675e;
+    font-size: 16px;
+    line-height: 2;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+
+/* VIDEO SECTION */
+
+.video-section {
+    margin-top: 75px;
+}
+
+.video-card {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.video-card iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* BACK BUTTON */
+
+.back-area {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #006241;
+    color: white;
+    border-radius: 35px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background-color: #00452e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+
+.detail-footer {
+    background-color: #004b36;
+    color: white;
+    text-align: center;
+    padding: 40px 0 25px;
+}
+
+.detail-footer h4 {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.detail-footer p {
+    color: #c6ded1;
+}
+
+.detail-footer hr {
+    border-color: rgba(255,255,255,0.3);
+}
+
+.detail-footer small {
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .detail-navbar {
+        padding: 10px;
+    }
+
+    .detail-navbar .nav-link {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .detail-hero {
+        min-height: 400px;
+        padding: 55px 7%;
+    }
+
+    .detail-hero h1 {
+        font-size: 34px;
+    }
+
+    .detail-hero h3 {
+        font-size: 18px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .destination-detail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-photo,
+    .destination-photo img {
+        min-height: 280px;
+        height: 280px;
+    }
+
+    .destination-description {
+        padding: 25px;
+    }
+
+    .destination-description h3 {
+        font-size: 25px;
+    }
+
+    .detail-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .about-card {
+        padding: 23px;
+    }
+
+}
+
+
+/* REVIEW SECTION */
+
+.review-section {
+    padding: 70px 0;
+}
+
+.review-summary {
+    text-align: center;
+    background: #f0f7f1;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+}
+
+.review-summary h3 {
+    color: #075b43;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.review-stars {
+    color: #e5a900;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.review-form-card,
+.review-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.review-form-card h3,
+.review-list h3 {
+    color: #075b43;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.review-submit-btn {
+    background: #075b43;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.review-submit-btn:hover {
+    background: #08764c;
+}
+
+.review-card {
+    border-left: 4px solid #83b995;
+}
+
+.review-card-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.review-card-header strong {
+    color: #075b43;
+}
+
+.review-date,
+.no-reviews {
+    color: #888;
+    font-size: 14px;
+}
+
+.review-card p {
+    margin-top: 15px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
