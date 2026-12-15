@@ -1,0 +1,11 @@
+# Java build output
+/build/
+/target/
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Eclipse local metadata
+.metadata/
